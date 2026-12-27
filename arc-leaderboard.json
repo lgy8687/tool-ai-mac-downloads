@@ -1,0 +1,637 @@
+{
+  "source": "https://arcprize.org/leaderboard",
+  "benchmark": "ARC-AGI-2 Semi-Private",
+  "fetched_at": "2026-12-27T15:03:22.673392+00:00",
+  "rows": [
+    {
+      "name": "Human Panel",
+      "score": 100.0,
+      "date": "—"
+    },
+    {
+      "name": "GPT-6.3 Astra",
+      "score": 95.8,
+      "date": "2026-12-11"
+    },
+    {
+      "name": "GPT-6.2 Astra",
+      "score": 95.8,
+      "date": "2026-11-17"
+    },
+    {
+      "name": "Claude Opus 5.6",
+      "score": 95.4,
+      "date": "2026-12-21"
+    },
+    {
+      "name": "GPT-6 Astra",
+      "score": 95.0,
+      "date": "2026-09-02"
+    },
+    {
+      "name": "Gemini 4 Carbon",
+      "score": 94.2,
+      "date": "2026-11-10"
+    },
+    {
+      "name": "GPT-6.1 Sol",
+      "score": 94.2,
+      "date": "2026-09-29"
+    },
+    {
+      "name": "Gemini 4 Neon",
+      "score": 93.8,
+      "date": "2026-11-18"
+    },
+    {
+      "name": "Claude Fable 5.2",
+      "score": 93.8,
+      "date": "2026-11-09"
+    },
+    {
+      "name": "Claude Opus 5.5",
+      "score": 93.3,
+      "date": "2026-09-22"
+    },
+    {
+      "name": "Gemini 4 Hydrogen",
+      "score": 92.5,
+      "date": "2026-11-12"
+    },
+    {
+      "name": "GPT-5.6 Sol",
+      "score": 92.5,
+      "date": "2026-07-09"
+    },
+    {
+      "name": "Claude Sonnet 5.6",
+      "score": 92.1,
+      "date": "2026-12-21"
+    },
+    {
+      "name": "Yi-Chia Chen @ Fields Model",
+      "score": 91.3,
+      "date": "2026-12-04"
+    },
+    {
+      "name": "Gemini 4 Argon",
+      "score": 91.3,
+      "date": "2026-10-13"
+    },
+    {
+      "name": "Claude Opus 5",
+      "score": 90.4,
+      "date": "2026-07-24"
+    },
+    {
+      "name": "Claude Fable 5.1",
+      "score": 90.0,
+      "date": "2026-09-01"
+    },
+    {
+      "name": "GPT-6 Sol",
+      "score": 89.6,
+      "date": "2026-09-22"
+    },
+    {
+      "name": "Gemini 3.8 Flash",
+      "score": 89.2,
+      "date": "2026-09-02"
+    },
+    {
+      "name": "Claude Fable 5",
+      "score": 89.2,
+      "date": "2026-06-09"
+    },
+    {
+      "name": "GPT-6.2 Sol",
+      "score": 85.8,
+      "date": "2026-11-17"
+    },
+    {
+      "name": "GPT-5.5",
+      "score": 85.0,
+      "date": "2026-04-22"
+    },
+    {
+      "name": "Gemini 3.7 Flash",
+      "score": 84.6,
+      "date": "2026-08-13"
+    },
+    {
+      "name": "GPT-5.5 Pro",
+      "score": 84.6,
+      "date": "2026-04-23"
+    },
+    {
+      "name": "Gemini 3 Deep Think (2/26)",
+      "score": 84.6,
+      "date": "2026-02-12"
+    },
+    {
+      "name": "Claude Sonnet 5.5",
+      "score": 83.9,
+      "date": "2026-09-28"
+    },
+    {
+      "name": "GPT-5.4 Pro",
+      "score": 83.3,
+      "date": "2026-03-04"
+    },
+    {
+      "name": "GPT-5.6 Terra",
+      "score": 82.5,
+      "date": "2026-07-09"
+    },
+    {
+      "name": "Inkling 2 Small",
+      "score": 81.7,
+      "date": "2026-11-05"
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "score": 80.8,
+      "date": "2026-12-14"
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1017",
+      "score": 78.1,
+      "date": "2026-10-17"
+    },
+    {
+      "name": "Gemini 3.1 Pro (Preview)",
+      "score": 77.1,
+      "date": "2026-02-19"
+    },
+    {
+      "name": "Dots3-Note Preview",
+      "score": 76.8,
+      "date": "2026-08-14"
+    },
+    {
+      "name": "Claude Opus 4.7",
+      "score": 75.8,
+      "date": "2026-04-16"
+    },
+    {
+      "name": "GPT-5.4",
+      "score": 74.0,
+      "date": "2026-03-05"
+    },
+    {
+      "name": "DeepSeek V4.1 Flash",
+      "score": 72.9,
+      "date": "2026-09-10"
+    },
+    {
+      "name": "GPT-5.2 (Refinement)",
+      "score": 72.9,
+      "date": "2026-02-03"
+    },
+    {
+      "name": "Claude Opus 4.8",
+      "score": 72.1,
+      "date": "2026-06-01"
+    },
+    {
+      "name": "Gemini 3.5 Flash",
+      "score": 72.1,
+      "date": "2026-05-19"
+    },
+    {
+      "name": "Claude Opus 4.6 (120K)",
+      "score": 69.2,
+      "date": "2026-02-05"
+    },
+    {
+      "name": "Grok 4.6",
+      "score": 67.1,
+      "date": "2026-08-12"
+    },
+    {
+      "name": "GLM-5.3-Flash",
+      "score": 65.8,
+      "date": "2026-08-26"
+    },
+    {
+      "name": "Grok 4.20 (Reasoning)",
+      "score": 65.1,
+      "date": "2026-03-09"
+    },
+    {
+      "name": "Mercury 3 Preview",
+      "score": 61.8,
+      "date": "2026-10-19"
+    },
+    {
+      "name": "Grok 4.7",
+      "score": 61.4,
+      "date": "2026-09-21"
+    },
+    {
+      "name": "DeepSeek V4 Flash 0731",
+      "score": 61.4,
+      "date": "2026-07-31"
+    },
+    {
+      "name": "Claude Haiku 5.5",
+      "score": 61.3,
+      "date": "2026-10-07"
+    },
+    {
+      "name": "DeepSeek V4 Pro 0813",
+      "score": 61.3,
+      "date": "2026-08-13"
+    },
+    {
+      "name": "Gemini 3.6 Flash",
+      "score": 60.4,
+      "date": "2026-07-21"
+    },
+    {
+      "name": "Kimi K3",
+      "score": 60.4,
+      "date": "2026-07-16"
+    },
+    {
+      "name": "Claude Sonnet 4.6",
+      "score": 60.4,
+      "date": "2026-02-17"
+    },
+    {
+      "name": "GPT-5.6 Luna 2026-07-30",
+      "score": 59.6,
+      "date": "2026-07-30"
+    },
+    {
+      "name": "GPT-6 Luna",
+      "score": 59.3,
+      "date": "2026-09-22"
+    },
+    {
+      "name": "GPT-5.6 Luna",
+      "score": 58.1,
+      "date": "2026-07-09"
+    },
+    {
+      "name": "Muse Spark Open",
+      "score": 57.5,
+      "date": "2026-10-15"
+    },
+    {
+      "name": "Amazon Ergo 1.0",
+      "score": 55.4,
+      "date": "2026-12-01"
+    },
+    {
+      "name": "GPT-5.2 Pro",
+      "score": 54.2,
+      "date": "2025-12-11"
+    },
+    {
+      "name": "Gemini 3 Pro (Refinement)",
+      "score": 54.0,
+      "date": "2025-12-04"
+    },
+    {
+      "name": "GPT-5.2",
+      "score": 52.9,
+      "date": "2025-12-11"
+    },
+    {
+      "name": "Grok 4.5",
+      "score": 52.6,
+      "date": "2026-07-16"
+    },
+    {
+      "name": "Inkling 2 Mini",
+      "score": 49.3,
+      "date": "2026-11-20"
+    },
+    {
+      "name": "Gemini 3 Deep Think (Preview) ²",
+      "score": 45.1,
+      "date": "2026-02-12"
+    },
+    {
+      "name": "Qwen3.8-27B",
+      "score": 42.4,
+      "date": "2026-08-14"
+    },
+    {
+      "name": "Inkling Small",
+      "score": 40.1,
+      "date": "2026-07-30"
+    },
+    {
+      "name": "Claude Opus 4.5",
+      "score": 37.6,
+      "date": "2025-11-24"
+    },
+    {
+      "name": "Inkling",
+      "score": 36.5,
+      "date": "2026-07-15"
+    },
+    {
+      "name": "Gemini 3 Flash (Preview)",
+      "score": 33.6,
+      "date": "2025-12-17"
+    },
+    {
+      "name": "Gemini 3 Pro",
+      "score": 31.1,
+      "date": "2025-11-18"
+    },
+    {
+      "name": "Grok 4 (Refinement)",
+      "score": 29.4,
+      "date": "2025-08-07"
+    },
+    {
+      "name": "NVARC",
+      "score": 27.6,
+      "date": "2024-11-03"
+    },
+    {
+      "name": "Grok 4 (Refinement)",
+      "score": 26.0,
+      "date": "2025-08-07"
+    },
+    {
+      "name": "Beam 1.0",
+      "score": 23.5,
+      "date": "2026-10-16"
+    },
+    {
+      "name": "GLM-5.2",
+      "score": 22.8,
+      "date": "2026-06-13"
+    },
+    {
+      "name": "GPT-5.4 Mini",
+      "score": 18.9,
+      "date": "2026-03-17"
+    },
+    {
+      "name": "GPT-5 Pro",
+      "score": 18.3,
+      "date": "2025-10-06"
+    },
+    {
+      "name": "GPT-5.1",
+      "score": 17.6,
+      "date": "2025-11-13"
+    },
+    {
+      "name": "Grok 4 (Thinking)",
+      "score": 16.0,
+      "date": "2025-07-09"
+    },
+    {
+      "name": "Claude Sonnet 4.5",
+      "score": 13.6,
+      "date": "2025-09-29"
+    },
+    {
+      "name": "Kimi K2.5",
+      "score": 11.8,
+      "date": "2026-01-27"
+    },
+    {
+      "name": "Gemini 3.5 Flash-Lite",
+      "score": 10.3,
+      "date": "2026-07-21"
+    },
+    {
+      "name": "GPT-5",
+      "score": 9.9,
+      "date": "2025-08-07"
+    },
+    {
+      "name": "Claude Opus 4",
+      "score": 8.6,
+      "date": "2025-05-22"
+    },
+    {
+      "name": "o3",
+      "score": 6.5,
+      "date": "2025-04-16"
+    },
+    {
+      "name": "Tiny Recursion Model (TRM)",
+      "score": 6.3,
+      "date": "2025-10-07"
+    },
+    {
+      "name": "o4-mini",
+      "score": 6.1,
+      "date": "2025-04-16"
+    },
+    {
+      "name": "Claude Sonnet 4",
+      "score": 5.8,
+      "date": "2025-05-22"
+    },
+    {
+      "name": "GPT-5.4 Nano",
+      "score": 5.7,
+      "date": "2026-03-17"
+    },
+    {
+      "name": "Grok 4 (Fast Reasoning)",
+      "score": 5.3,
+      "date": "2025-09-19"
+    },
+    {
+      "name": "GLM-5",
+      "score": 4.9,
+      "date": "2026-02-20"
+    },
+    {
+      "name": "MiniMax M2.5",
+      "score": 4.9,
+      "date": "2026-02-12"
+    },
+    {
+      "name": "Gemini 2.5 Pro",
+      "score": 4.9,
+      "date": "2025-06-17"
+    },
+    {
+      "name": "o3-pro",
+      "score": 4.9,
+      "date": "2025-06-10"
+    },
+    {
+      "name": "GPT-5 Mini",
+      "score": 4.4,
+      "date": "2025-08-07"
+    },
+    {
+      "name": "DeepSeek V3.2",
+      "score": 4.0,
+      "date": "2025-12-01"
+    },
+    {
+      "name": "Claude Haiku 4.5",
+      "score": 4.0,
+      "date": "2025-10-15"
+    },
+    {
+      "name": "o3 (Preview) ¹",
+      "score": 4.0,
+      "date": "2024-12-20"
+    },
+    {
+      "name": "Gemini 2.5 Pro (Preview)",
+      "score": 3.8,
+      "date": "2025-02-19"
+    },
+    {
+      "name": "GPT-5 Nano",
+      "score": 2.5,
+      "date": "2025-08-07"
+    },
+    {
+      "name": "Gemini 2.5 Flash (Preview)",
+      "score": 2.5,
+      "date": "2025-05-20"
+    },
+    {
+      "name": "ARChitects",
+      "score": 2.5,
+      "date": "2024-11-03"
+    },
+    {
+      "name": "o3-mini",
+      "score": 2.1,
+      "date": "2025-01-31"
+    },
+    {
+      "name": "Hierarchical Reasoning Model (HRM)",
+      "score": 2.0,
+      "date": "2025-08-07"
+    },
+    {
+      "name": "Nemotron 3.5 Super VL",
+      "score": 1.9,
+      "date": "2026-10-15"
+    },
+    {
+      "name": "Icecuber",
+      "score": 1.6,
+      "date": "2023-11-03"
+    },
+    {
+      "name": "Qwen3-235B-A22B Instruct (25/07)",
+      "score": 1.3,
+      "date": "2025-07-25"
+    },
+    {
+      "name": "Codex Mini (Latest)",
+      "score": 1.3,
+      "date": "2025-05-23"
+    },
+    {
+      "name": "Gemini 2.0 Flash",
+      "score": 1.3,
+      "date": "2025-02-02"
+    },
+    {
+      "name": "DeepSeek R1",
+      "score": 1.3,
+      "date": "2025-01-20"
+    },
+    {
+      "name": "o1-preview",
+      "score": 1.3,
+      "date": "2024-09-12"
+    },
+    {
+      "name": "DeepSeek R1 (05/28)",
+      "score": 1.1,
+      "date": "2025-05-28"
+    },
+    {
+      "name": "Claude Sonnet 3.7",
+      "score": 0.9,
+      "date": "2025-02-24"
+    },
+    {
+      "name": "GPT-4.5",
+      "score": 0.8,
+      "date": "2025-02-27"
+    },
+    {
+      "name": "Gemini 1.5 Pro",
+      "score": 0.8,
+      "date": "2025-02-15"
+    },
+    {
+      "name": "o1-mini",
+      "score": 0.8,
+      "date": "2024-09-12"
+    },
+    {
+      "name": "GPT-4.1",
+      "score": 0.4,
+      "date": "2025-04-14"
+    },
+    {
+      "name": "Grok 3 Mini",
+      "score": 0.4,
+      "date": "2025-02-19"
+    },
+    {
+      "name": "Magistral Small",
+      "score": 0.0,
+      "date": "2025-06-10"
+    },
+    {
+      "name": "Magistral Medium",
+      "score": 0.0,
+      "date": "2025-06-10"
+    },
+    {
+      "name": "Magistral Medium (Thinking)",
+      "score": 0.0,
+      "date": "2025-06-10"
+    },
+    {
+      "name": "GPT-4.1 Nano",
+      "score": 0.0,
+      "date": "2025-04-14"
+    },
+    {
+      "name": "GPT-4.1 Mini",
+      "score": 0.0,
+      "date": "2025-04-14"
+    },
+    {
+      "name": "Llama 4 Maverick",
+      "score": 0.0,
+      "date": "2025-04-05"
+    },
+    {
+      "name": "Llama 4 Scout",
+      "score": 0.0,
+      "date": "2025-04-05"
+    },
+    {
+      "name": "Grok 3",
+      "score": 0.0,
+      "date": "2025-02-19"
+    },
+    {
+      "name": "GPT-4o",
+      "score": 0.0,
+      "date": "2024-11-20"
+    },
+    {
+      "name": "GPT-4o Mini",
+      "score": 0.0,
+      "date": "2024-07-18"
+    }
+  ]
+}
