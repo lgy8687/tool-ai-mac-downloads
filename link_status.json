@@ -1,0 +1,1097 @@
+{
+  "checked_at": "2026-12-26 20:09:31",
+  "results": [
+    {
+      "id": "aionui",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "bytes 0-0/290125639",
+        "final_url": "https://static.aionui.com/releases/2.2.2/AionUi-2.2.2-mac-arm64.dmg",
+        "url": "https://static.aionui.com/releases/2.2.2/AionUi-2.2.2-mac-arm64.dmg"
+      },
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "bytes 0-0/288226940",
+        "final_url": "https://static.aionui.com/releases/2.2.2/AionUi-2.2.2-mac-x64.dmg",
+        "url": "https://static.aionui.com/releases/2.2.2/AionUi-2.2.2-mac-x64.dmg"
+      }
+    },
+    {
+      "id": "amp-app",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "bytes 0-0/17334014",
+        "final_url": "https://static.ampcode.com/mac/Amp-1.0-1840.dmg",
+        "url": "https://static.ampcode.com/mac/Amp-1.0-1840.dmg"
+      }
+    },
+    {
+      "id": "antigravity",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "bytes 0-0/262079070",
+        "final_url": "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.43.1-4643048328658944/darwin-arm/Antigravity.dmg",
+        "url": "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.43.1-4643048328658944/darwin-arm/Antigravity.dmg"
+      },
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "bytes 0-0/269891116",
+        "final_url": "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.43.1-4643048328658944/darwin-x64/Antigravity.dmg",
+        "url": "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.43.1-4643048328658944/darwin-x64/Antigravity.dmg"
+      }
+    },
+    {
+      "id": "antigravity-ide",
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "bytes 0-0/180659609",
+        "final_url": "https://edgedl.me.gvt1.com/edgedl/release2/j0qc3/antigravity/stable/2.10.0-5643617398816768/darwin-x64/Antigravity%20IDE.dmg",
+        "url": "https://edgedl.me.gvt1.com/edgedl/release2/j0qc3/antigravity/stable/2.10.0-5643617398816768/darwin-x64/Antigravity%20IDE.dmg"
+      },
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "bytes 0-0/174453682",
+        "final_url": "https://edgedl.me.gvt1.com/edgedl/release2/j0qc3/antigravity/stable/2.10.0-5643617398816768/darwin-arm/Antigravity%20IDE.dmg",
+        "url": "https://edgedl.me.gvt1.com/edgedl/release2/j0qc3/antigravity/stable/2.10.0-5643617398816768/darwin-arm/Antigravity%20IDE.dmg"
+      }
+    },
+    {
+      "id": "anythingllm",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "",
+        "content_range": "bytes 0-0/548575684",
+        "final_url": "https://cdn.anythingllm.com/latest/AnythingLLMDesktop-Silicon.dmg",
+        "url": "https://cdn.anythingllm.com/latest/AnythingLLMDesktop-Silicon.dmg"
+      },
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "",
+        "content_range": "bytes 0-0/502623087",
+        "final_url": "https://cdn.anythingllm.com/latest/AnythingLLMDesktop.dmg",
+        "url": "https://cdn.anythingllm.com/latest/AnythingLLMDesktop.dmg"
+      }
+    },
+    {
+      "id": "auto-claude",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/235734919",
+        "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1110222585/d74f05a6-335d-4140-b9dc-1201430433a8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-26T12%3A49%3A31Z&rscd=attachment%3B+filename%3DAuto-Claude-2.7.6-darwin-arm64.dmg&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-26T11%3A48%3A40Z&ske=2026-12-26T12%3A49%3A31Z&sks=b&skv=2018-11-09&sig=9lcWLiLhMc%2Bnvrn9BmSZQwZy0wIqakbEyVHNEwZhSGk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODI5MDU2NywibmJmIjoxNzk4Mjg2OTY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gM7W9-uA9ki_KlNiz5L4gZstt_RDLJDSEDt7wC9SttM&response-content-disposition=attachment%3B%20filename%3DAuto-Claude-2.7.6-darwin-arm64.dmg&response-content-type=application%2Foctet-stream",
+        "url": "https://github.com/AndyMik90/Aperant/releases/download/v2.7.6/Auto-Claude-2.7.6-darwin-arm64.dmg"
+      },
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/191549307",
+        "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1110222585/5f1fb7bc-16d9-4036-a0a7-343b7fed2e80?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-26T12%3A43%3A39Z&rscd=attachment%3B+filename%3DAuto-Claude-2.7.6-darwin-x64.dmg&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-26T11%3A43%3A16Z&ske=2026-12-26T12%3A43%3A39Z&sks=b&skv=2018-11-09&sig=tNEogV6W6gxCBXB5uoWxJ0pF%2F0%2ByVygMBSP9ZQsDHb0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODI5MDU2NywibmJmIjoxNzk4Mjg2OTY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gM7W9-uA9ki_KlNiz5L4gZstt_RDLJDSEDt7wC9SttM&response-content-disposition=attachment%3B%20filename%3DAuto-Claude-2.7.6-darwin-x64.dmg&response-content-type=application%2Foctet-stream",
+        "url": "https://github.com/AndyMik90/Aperant/releases/download/v2.7.6/Auto-Claude-2.7.6-darwin-x64.dmg"
+      }
+    },
+    {
+      "id": "autoclaw",
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/351472405",
+        "final_url": "https://autoglm.aminer.cn/zwork/updates/production/official/darwin-x64/AutoClaw-2.9.0-x64-cn.dmg",
+        "url": "https://autoglm.aminer.cn/zwork/updates/production/official/darwin-x64/AutoClaw-2.9.0-x64-cn.dmg"
+      },
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/331725252",
+        "final_url": "https://autoglm.aminer.cn/zwork/updates/production/official/darwin-arm64/AutoClaw-2.9.0-arm64-cn.dmg",
+        "url": "https://autoglm.aminer.cn/zwork/updates/production/official/darwin-arm64/AutoClaw-2.9.0-arm64-cn.dmg"
+      }
+    },
+    {
+      "id": "bibigpt",
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "bytes 0-0/183299571",
+        "final_url": "https://bibigpt-apps.chatvid.ai/desktop-releases/BibiGPT-4.754.1-darwin-x86_64.dmg",
+        "url": "https://bibigpt-apps.chatvid.ai/desktop-releases/BibiGPT-4.754.1-darwin-x86_64.dmg"
+      },
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "bytes 0-0/246840170",
+        "final_url": "https://bibigpt-apps.chatvid.ai/desktop-releases/BibiGPT-4.898.0-darwin-aarch64.dmg",
+        "url": "https://bibigpt-apps.chatvid.ai/desktop-releases/BibiGPT-4.898.0-darwin-aarch64.dmg"
+      }
+    },
+    {
+      "id": "block-goose",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/184190470",
+        "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/846698999/7a06ed7e-09e8-4861-9374-aa7e43933417?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-26T13%3A03%3A43Z&rscd=attachment%3B+filename%3DGoose.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-26T12%3A03%3A40Z&ske=2026-12-26T13%3A03%3A43Z&sks=b&skv=2018-11-09&sig=QADtEgx2MXi3goirnYQliH5gQfnFvNU%2FMhgKASOkKO4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODI5MDU2OCwibmJmIjoxNzk4Mjg2OTY4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0l942SpYhRLmXseFHJHIC6y0cYw81F_7xvNgam2aJIo&response-content-disposition=attachment%3B%20filename%3DGoose.zip&response-content-type=application%2Foctet-stream",
+        "url": "https://github.com/block/goose/releases/download/v1.64.0/Goose.zip"
+      },
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/196329166",
+        "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/846698999/971e7615-6916-49b3-b6a0-48aa9e14989a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-26T13%3A00%3A06Z&rscd=attachment%3B+filename%3DGoose_intel_mac.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-26T11%3A59%3A09Z&ske=2026-12-26T13%3A00%3A06Z&sks=b&skv=2018-11-09&sig=U0%2BobSLhWNJbsoZIWr7%2FD8aH7cCc9RbKro0%2B4ey6%2BPI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODI5MDU2OCwibmJmIjoxNzk4Mjg2OTY4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0l942SpYhRLmXseFHJHIC6y0cYw81F_7xvNgam2aJIo&response-content-disposition=attachment%3B%20filename%3DGoose_intel_mac.zip&response-content-type=application%2Foctet-stream",
+        "url": "https://github.com/block/goose/releases/download/v1.64.0/Goose_intel_mac.zip"
+      }
+    },
+    {
+      "id": "chatgpt",
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/zip",
+        "content_range": "bytes 0-0/763598292",
+        "final_url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1218.51550.zip",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1218.51550.zip"
+      },
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/zip",
+        "content_range": "bytes 0-0/746947955",
+        "final_url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1218.51550.zip",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1218.51550.zip"
+      }
+    },
+    {
+      "id": "chatgpt-atlas",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "bytes 0-0/269967267",
+        "final_url": "https://persistent.oaistatic.com/atlas/public/ChatGPT_Atlas_Desktop_public_1.2026.189.1_20260724200710000.dmg",
+        "url": "https://persistent.oaistatic.com/atlas/public/ChatGPT_Atlas_Desktop_public_1.2026.189.1_20260724200710000.dmg"
+      }
+    },
+    {
+      "id": "cherry-studio",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/237634202",
+        "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/805155266/63725bca-c1ef-457f-a885-e3b4af44d6ce?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-26T13%3A03%3A08Z&rscd=attachment%3B+filename%3DCherry-Studio-2.2.11-mac-arm64.dmg&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-26T12%3A03%3A04Z&ske=2026-12-26T13%3A03%3A08Z&sks=b&skv=2018-11-09&sig=55Utqx4ABCU7oe76mAYeNp1FdwOTF8%2Fd%2BoexJxt%2BewI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODI5MDU2NCwibmJmIjoxNzk4Mjg2OTY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.iAMdVONj9D71N4UsubXJxNC_qAT0SjsNVPwlvDG52Zo&response-content-disposition=attachment%3B%20filename%3DCherry-Studio-2.2.11-mac-arm64.dmg&response-content-type=application%2Foctet-stream",
+        "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-mac-arm64.dmg"
+      },
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/270514407",
+        "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/805155266/12588e41-a161-4dc8-a2d8-e1b4413c9b12?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-26T13%3A05%3A29Z&rscd=attachment%3B+filename%3DCherry-Studio-2.2.11-mac-x64.dmg&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-26T12%3A04%3A37Z&ske=2026-12-26T13%3A05%3A29Z&sks=b&skv=2018-11-09&sig=t8R1IAMIDjTMpaxd9MSwFVVtyJFCgACSMXpFmlfKUtE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODI5MDU2NCwibmJmIjoxNzk4Mjg2OTY0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.iAMdVONj9D71N4UsubXJxNC_qAT0SjsNVPwlvDG52Zo&response-content-disposition=attachment%3B%20filename%3DCherry-Studio-2.2.11-mac-x64.dmg&response-content-type=application%2Foctet-stream",
+        "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-mac-x64.dmg"
+      }
+    },
+    {
+      "id": "claude",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/zip",
+        "content_range": "bytes 0-0/426227413",
+        "final_url": "https://downloads.claude.ai/releases/darwin/universal/20.3155.1/Claude-36341367c8cb1f07dc05a61b28902830e86018f4.zip",
+        "url": "https://downloads.claude.ai/releases/darwin/universal/20.3155.1/Claude-36341367c8cb1f07dc05a61b28902830e86018f4.zip"
+      }
+    },
+    {
+      "id": "claude-code@latest",
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/318247952",
+        "final_url": "https://downloads.claude.ai/claude-code-releases/2.1.358/darwin-x64/claude",
+        "url": "https://downloads.claude.ai/claude-code-releases/2.1.358/darwin-x64/claude"
+      },
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/339743312",
+        "final_url": "https://downloads.claude.ai/claude-code-releases/2.1.358/darwin-arm64/claude",
+        "url": "https://downloads.claude.ai/claude-code-releases/2.1.358/darwin-arm64/claude"
+      }
+    },
+    {
+      "id": "claude-duet",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/zip",
+        "content_range": "bytes 0-0/176942917",
+        "final_url": "https://downloads.claude.ai/claude-duet/mac/builds/51208940362/AiboMac-1.261222.zip",
+        "url": "https://downloads.claude.ai/claude-duet/mac/builds/51208940362/AiboMac-1.261222.zip"
+      }
+    },
+    {
+      "id": "cline-app",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/224489165",
+        "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/824874689/2ed261f2-9a74-4e1f-9b3c-dd53bcf488c0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-26T12%3A48%3A56Z&rscd=attachment%3B+filename%3DCline_0.0.52_universal.dmg&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-26T11%3A48%3A23Z&ske=2026-12-26T12%3A48%3A56Z&sks=b&skv=2018-11-09&sig=9Tfc3oNztteNxclQVvfSzb0rtNouyfoBYrsv9WAu2c0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODI5MDU2NywibmJmIjoxNzk4Mjg2OTY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gM7W9-uA9ki_KlNiz5L4gZstt_RDLJDSEDt7wC9SttM&response-content-disposition=attachment%3B%20filename%3DCline_0.0.52_universal.dmg&response-content-type=application%2Foctet-stream",
+        "url": "https://github.com/cline/cline/releases/download/desktop-v0.0.52/Cline_0.0.52_universal.dmg"
+      }
+    },
+    {
+      "id": "codebuddy",
+      "arm": {
+        "status": 200,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/zip",
+        "content_range": "",
+        "final_url": "https://codebuddy-1328495429.cos.accelerate.myqcloud.com/aiide/darwin-arm64/CodeBuddy-darwin-arm64-4.12.2.41207131-425ab70e.zip",
+        "url": "https://codebuddy-1328495429.cos.accelerate.myqcloud.com/aiide/darwin-arm64/CodeBuddy-darwin-arm64-4.12.2.41207131-425ab70e.zip"
+      },
+      "intel": {
+        "status": 200,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/zip",
+        "content_range": "",
+        "final_url": "https://codebuddy-1328495429.cos.accelerate.myqcloud.com/aiide/darwin-x64/CodeBuddy-darwin-x64-4.12.2.41207131-425ab70e.zip",
+        "url": "https://codebuddy-1328495429.cos.accelerate.myqcloud.com/aiide/darwin-x64/CodeBuddy-darwin-x64-4.12.2.41207131-425ab70e.zip"
+      }
+    },
+    {
+      "id": "codebuddy-cn",
+      "intel": {
+        "status": 200,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/zip",
+        "content_range": "",
+        "final_url": "https://acc-1258344699.cos.accelerate.myqcloud.com/aiide/darwin-x64/CodeBuddy-darwin-x64-5.0.0.45707234-80058dbc-cn.zip",
+        "url": "https://acc-1258344699.cos.accelerate.myqcloud.com/aiide/darwin-x64/CodeBuddy-darwin-x64-5.0.0.45707234-80058dbc-cn.zip"
+      },
+      "arm": {
+        "status": 200,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/zip",
+        "content_range": "",
+        "final_url": "https://acc-1258344699.cos.accelerate.myqcloud.com/aiide/darwin-arm64/CodeBuddy-darwin-arm64-5.0.0.45707234-80058dbc-cn.zip",
+        "url": "https://acc-1258344699.cos.accelerate.myqcloud.com/aiide/darwin-arm64/CodeBuddy-darwin-arm64-5.0.0.45707234-80058dbc-cn.zip"
+      }
+    },
+    {
+      "id": "codex",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/177929905",
+        "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/965415649/fa902f9e-117e-4376-8565-3c85bb01c491?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-26T12%3A53%3A10Z&rscd=attachment%3B+filename%3Dcodex-package-aarch64-apple-darwin.tar.gz&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-26T11%3A52%3A23Z&ske=2026-12-26T12%3A53%3A10Z&sks=b&skv=2018-11-09&sig=TgVa8uB7jxRrBaGNKm4FxGr3lPQ4c1HwuEnOMQLFCcU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODI5MDU2NiwibmJmIjoxNzk4Mjg2OTY2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.KIoaSSUegETsoWGWlUGKCtX7lcZMc667l-2NBV1GhiY&response-content-disposition=attachment%3B%20filename%3Dcodex-package-aarch64-apple-darwin.tar.gz&response-content-type=application%2Foctet-stream",
+        "url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-aarch64-apple-darwin.tar.gz"
+      },
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/192443768",
+        "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/965415649/5f2021e4-c9f5-47f9-bbf4-f2068958c660?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-26T13%3A03%3A25Z&rscd=attachment%3B+filename%3Dcodex-package-x86_64-apple-darwin.tar.gz&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-26T12%3A02%3A43Z&ske=2026-12-26T13%3A03%3A25Z&sks=b&skv=2018-11-09&sig=EQLY0fzCD2tbVyGZNk11wmb6Dl7B0MW%2BeTx3iQo6%2FII%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODI5MDU2NiwibmJmIjoxNzk4Mjg2OTY2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.KIoaSSUegETsoWGWlUGKCtX7lcZMc667l-2NBV1GhiY&response-content-disposition=attachment%3B%20filename%3Dcodex-package-x86_64-apple-darwin.tar.gz&response-content-type=application%2Foctet-stream",
+        "url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-x86_64-apple-darwin.tar.gz"
+      }
+    },
+    {
+      "id": "codex-app",
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/zip",
+        "content_range": "bytes 0-0/494464945",
+        "final_url": "https://persistent.oaistatic.com/codex-app-prod/Codex-darwin-x64-26.623.141536.zip",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/Codex-darwin-x64-26.623.141536.zip"
+      },
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/zip",
+        "content_range": "bytes 0-0/534731967",
+        "final_url": "https://persistent.oaistatic.com/codex-app-prod/Codex-darwin-arm64-26.623.141536.zip",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/Codex-darwin-arm64-26.623.141536.zip"
+      }
+    },
+    {
+      "id": "comet",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "GET",
+        "type": "",
+        "content_range": "bytes 0-0/271609473",
+        "final_url": "https://pplx-browser-binaries.a0adf9b772aecba4fa8883581f3c9180.r2.cloudflarestorage.com/159.0.8154.572/comet_latest.dmg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Checksum-Mode=ENABLED&X-Amz-Credential=e9bc7b1db0e6db5ae3d345b6e585cbea%2F20261226%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261226T120929Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&x-id=GetObject&X-Amz-Signature=98534199528358698a4486cad93595ef6ab5a693d904b3e41451fcd8297bf072",
+        "url": "https://www.perplexity.ai/rest/browser/download?channel=stable&platform=mac_arm64"
+      },
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "GET",
+        "type": "",
+        "content_range": "bytes 0-0/271609473",
+        "final_url": "https://pplx-browser-binaries.a0adf9b772aecba4fa8883581f3c9180.r2.cloudflarestorage.com/159.0.8154.572/comet_latest.dmg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Checksum-Mode=ENABLED&X-Amz-Credential=e9bc7b1db0e6db5ae3d345b6e585cbea%2F20261226%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261226T120929Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&x-id=GetObject&X-Amz-Signature=98534199528358698a4486cad93595ef6ab5a693d904b3e41451fcd8297bf072",
+        "url": "https://www.perplexity.ai/rest/browser/download?channel=stable&platform=mac_x64"
+      }
+    },
+    {
+      "id": "comfy",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "binary/octet-stream",
+        "content_range": "bytes 0-0/201685153",
+        "final_url": "https://download.todesktop.com/241012ess7yxs0e/Comfy%20Desktop%201.4.0%20-%20Build%202612235e8f4sqz4-arm64-mac.zip",
+        "url": "https://download.todesktop.com/241012ess7yxs0e/Comfy%20Desktop%201.4.0%20-%20Build%202612235e8f4sqz4-arm64-mac.zip"
+      }
+    },
+    {
+      "id": "copilot-cli",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/172653518",
+        "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/585860664/f391c450-a264-4b32-b728-a23a262545c0?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-26T12%3A42%3A54Z&rscd=attachment%3B+filename%3Dcopilot-darwin-arm64.tar.gz&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-26T11%3A41%3A57Z&ske=2026-12-26T12%3A42%3A54Z&sks=b&skv=2018-11-09&sig=4oSo9GlNEc33Ez7mHydNTbGiHTiGePthHmW4kTzyVnE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODI5MDU2NiwibmJmIjoxNzk4Mjg2OTY2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.KIoaSSUegETsoWGWlUGKCtX7lcZMc667l-2NBV1GhiY&response-content-disposition=attachment%3B%20filename%3Dcopilot-darwin-arm64.tar.gz&response-content-type=application%2Foctet-stream",
+        "url": "https://github.com/github/copilot-cli/releases/download/v1.0.129/copilot-darwin-arm64.tar.gz"
+      },
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/181439134",
+        "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/585860664/51c8a437-a44f-43b6-81df-04b93653ec6c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-26T12%3A46%3A12Z&rscd=attachment%3B+filename%3Dcopilot-darwin-x64.tar.gz&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-26T11%3A45%3A41Z&ske=2026-12-26T12%3A46%3A12Z&sks=b&skv=2018-11-09&sig=HSbrlVXHsyJ%2FAb28SfVBrx9SW6mKez8OZ50qMozCWtQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODI5MDU2NiwibmJmIjoxNzk4Mjg2OTY2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.KIoaSSUegETsoWGWlUGKCtX7lcZMc667l-2NBV1GhiY&response-content-disposition=attachment%3B%20filename%3Dcopilot-darwin-x64.tar.gz&response-content-type=application%2Foctet-stream",
+        "url": "https://github.com/github/copilot-cli/releases/download/v1.0.129/copilot-darwin-x64.tar.gz"
+      }
+    },
+    {
+      "id": "cursor",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "bytes 0-0/192027199",
+        "final_url": "https://downloads.cursor.com/production/5bc9968f8fd296fb222e9752a5194c9ae05aa76c/darwin/arm64/GrokBuild-darwin-arm64.dmg",
+        "url": "https://api2.cursor.sh/updates/download/golden/darwin-arm64/cursor/3.36.4"
+      },
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "bytes 0-0/213910193",
+        "final_url": "https://downloads.cursor.com/production/5bc9968f8fd296fb222e9752a5194c9ae05aa76c/darwin/x64/GrokBuild-darwin-x64.dmg",
+        "url": "https://api2.cursor.sh/updates/download/golden/darwin-x64/cursor/3.36.4"
+      }
+    },
+    {
+      "id": "cursor-cli",
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-tar",
+        "content_range": "bytes 0-0/180683712",
+        "final_url": "https://downloads.cursor.com/lab/2026.12.23-045d656/darwin/x64/agent-cli-package.tar.gz",
+        "url": "https://downloads.cursor.com/lab/2026.12.23-045d656/darwin/x64/agent-cli-package.tar.gz"
+      },
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-tar",
+        "content_range": "bytes 0-0/173358672",
+        "final_url": "https://downloads.cursor.com/lab/2026.12.23-045d656/darwin/arm64/agent-cli-package.tar.gz",
+        "url": "https://downloads.cursor.com/lab/2026.12.23-045d656/darwin/arm64/agent-cli-package.tar.gz"
+      }
+    },
+    {
+      "id": "deepseek-harness",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/zip",
+        "content_range": "bytes 0-0/376698978",
+        "final_url": "https://download.deepseek.com/dsh-desk/bin/mac-arm64/stable/deepseek-harness-0.3.0-rc.5-mac-arm64.zip",
+        "url": "https://download.deepseek.com/dsh-desk/bin/mac-arm64/stable/deepseek-harness-0.3.0-rc.5-mac-arm64.zip"
+      }
+    },
+    {
+      "id": "descript",
+      "intel": {
+        "status": 200,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "",
+        "final_url": "https://electron.descript.com/Descript-114.0.4-release.20250509.32955.dmg",
+        "url": "https://electron.descript.com/Descript-114.0.4-release.20250509.32955.dmg"
+      },
+      "arm": {
+        "status": 200,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "",
+        "final_url": "https://electron.descript.com/Descript-114.0.4-release.20250509.32955-arm64.dmg",
+        "url": "https://electron.descript.com/Descript-114.0.4-release.20250509.32955-arm64.dmg"
+      }
+    },
+    {
+      "id": "devin-cli",
+      "arm": {
+        "status": 200,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-tar",
+        "content_range": "",
+        "final_url": "https://static.devin.ai/cli/3000.18.13/devin-3000.18.13-aarch64-apple-darwin.tar.gz",
+        "url": "https://static.devin.ai/cli/3000.18.13/devin-3000.18.13-aarch64-apple-darwin.tar.gz"
+      },
+      "intel": {
+        "status": 200,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-tar",
+        "content_range": "",
+        "final_url": "https://static.devin.ai/cli/3000.18.13/devin-3000.18.13-x86_64-apple-darwin.tar.gz",
+        "url": "https://static.devin.ai/cli/3000.18.13/devin-3000.18.13-x86_64-apple-darwin.tar.gz"
+      }
+    },
+    {
+      "id": "devin-desktop",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "",
+        "content_range": "bytes 0-0/411787246",
+        "final_url": "https://windsurf-stable.codeiumdata.com/darwin-arm64-dmg/stable/ff4183aacc5a3ecc18c8e9f9a1e94136878b822a-960dfbb97cdd712c2dc19fc0635548f3/Devin-darwin-arm64-3.18.13.dmg",
+        "url": "https://windsurf-stable.codeiumdata.com/darwin-arm64-dmg/stable/ff4183aacc5a3ecc18c8e9f9a1e94136878b822a-960dfbb97cdd712c2dc19fc0635548f3/Devin-darwin-arm64-3.18.13.dmg"
+      },
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "",
+        "content_range": "bytes 0-0/428129622",
+        "final_url": "https://windsurf-stable.codeiumdata.com/darwin-x64-dmg/stable/ff4183aacc5a3ecc18c8e9f9a1e94136878b822a-960dfbb97cdd712c2dc19fc0635548f3/Devin-darwin-x64-3.18.13.dmg",
+        "url": "https://windsurf-stable.codeiumdata.com/darwin-x64-dmg/stable/ff4183aacc5a3ecc18c8e9f9a1e94136878b822a-960dfbb97cdd712c2dc19fc0635548f3/Devin-darwin-x64-3.18.13.dmg"
+      }
+    },
+    {
+      "id": "dia",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "bytes 0-0/848268262",
+        "final_url": "https://releases.diabrowser.com/release/Dia-latest.dmg",
+        "url": "https://releases.diabrowser.com/release/Dia-latest.dmg"
+      }
+    },
+    {
+      "id": "diffusionbee",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/291305301",
+        "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/533127272/0e622ecf-f63f-497c-9223-5fa934977f3d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-26T12%3A46%3A51Z&rscd=attachment%3B+filename%3DDiffusionBee_MPS_arm64-2.5.3.dmg&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-26T11%3A46%3A21Z&ske=2026-12-26T12%3A46%3A51Z&sks=b&skv=2018-11-09&sig=7OaJSfpNRwkREGqaZGvtzUBd4XLdXU0xDETvc6cUfGo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODI5MDU2OSwibmJmIjoxNzk4Mjg2OTY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kbNFFH4R1zoyv7ypXkfniG43Vw0ICTPZ6Q8b1P5LnOM&response-content-disposition=attachment%3B%20filename%3DDiffusionBee_MPS_arm64-2.5.3.dmg&response-content-type=application%2Foctet-stream",
+        "url": "https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/download/2.5.3/DiffusionBee_MPS_arm64-2.5.3.dmg"
+      },
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/327007089",
+        "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/533127272/1a98e9f2-9561-43e7-81aa-8f2724820ecf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-26T12%3A49%3A49Z&rscd=attachment%3B+filename%3DDiffusionBee_MPS_Intel-2.5.3.dmg&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-26T11%3A49%3A31Z&ske=2026-12-26T12%3A49%3A49Z&sks=b&skv=2018-11-09&sig=iZ8vWz5odZcM1EUu6hLSFe8ZRIJ%2BhpAq4%2Byi4jFaJbc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODI5MDU2OSwibmJmIjoxNzk4Mjg2OTY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kbNFFH4R1zoyv7ypXkfniG43Vw0ICTPZ6Q8b1P5LnOM&response-content-disposition=attachment%3B%20filename%3DDiffusionBee_MPS_Intel-2.5.3.dmg&response-content-type=application%2Foctet-stream",
+        "url": "https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/download/2.5.3/DiffusionBee_MPS_intel-2.5.3.dmg"
+      }
+    },
+    {
+      "id": "doubao",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "bytes 0-0/918282174",
+        "final_url": "https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao_pc/2.41.16/Doubao_universal_2.41.16.dmg",
+        "url": "https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao_pc/2.41.16/Doubao_universal_2.41.16.dmg"
+      }
+    },
+    {
+      "id": "draw-things",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/zip",
+        "content_range": "bytes 0-0/247931034",
+        "final_url": "https://static.drawthings.ai/DrawThings-26.1123.0-5b18d539.zip",
+        "url": "https://static.drawthings.ai/DrawThings-26.1123.0-5b18d539.zip"
+      }
+    },
+    {
+      "id": "github-copilot-app",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/512021664",
+        "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1212958625/46fa08f3-d29b-4aee-86a8-02ef4d8f1270?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-26T12%3A52%3A59Z&rscd=attachment%3B+filename%3DGitHub-Copilot-darwin-arm64.dmg&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-26T11%3A52%3A16Z&ske=2026-12-26T12%3A52%3A59Z&sks=b&skv=2018-11-09&sig=kc5Ik%2F9D%2F05ow8S3aGhWVvI5y2ULxkMKrJfFIqJepKM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODI5MDU2NSwibmJmIjoxNzk4Mjg2OTY1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fbD1ewYZc3mynyAejG6SDGaxz5XJGj6XK10TCANVIFk&response-content-disposition=attachment%3B%20filename%3DGitHub-Copilot-darwin-arm64.dmg&response-content-type=application%2Foctet-stream",
+        "url": "https://github.com/github/app/releases/download/v1.8.0/GitHub-Copilot-darwin-arm64.dmg"
+      },
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/527625252",
+        "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1212958625/1e1f1f28-01ef-4dc1-9817-8bf453931b30?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-26T12%3A54%3A40Z&rscd=attachment%3B+filename%3DGitHub-Copilot-darwin-x64.dmg&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-26T11%3A54%3A30Z&ske=2026-12-26T12%3A54%3A40Z&sks=b&skv=2018-11-09&sig=PNflqyGvfbavRHiobMc2eSISGQkEs1BuOLSDkeJD77E%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODI5MDU2NSwibmJmIjoxNzk4Mjg2OTY1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fbD1ewYZc3mynyAejG6SDGaxz5XJGj6XK10TCANVIFk&response-content-disposition=attachment%3B%20filename%3DGitHub-Copilot-darwin-x64.dmg&response-content-type=application%2Foctet-stream",
+        "url": "https://github.com/github/app/releases/download/v1.8.0/GitHub-Copilot-darwin-x64.dmg"
+      }
+    },
+    {
+      "id": "google-gemini",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "bytes 0-0/232654930",
+        "final_url": "https://dl.google.com/release2/j33ro/release/Gemini.dmg",
+        "url": "https://dl.google.com/release2/j33ro/release/Gemini.dmg"
+      }
+    },
+    {
+      "id": "gpt4all",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/319600812",
+        "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/619959033/0ae8fff3-59da-46e1-8bea-8bdd0d3f0f72?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-26T13%3A07%3A48Z&rscd=attachment%3B+filename%3Dgpt4all-installer-macos-v3.10.0.dmg&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-26T12%3A07%3A16Z&ske=2026-12-26T13%3A07%3A48Z&sks=b&skv=2018-11-09&sig=WxoGoXSnUOIaWlIMJ8xyUjJ5y6BaD9Q%2BPlFilv3NY14%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODI5MDU2OCwibmJmIjoxNzk4Mjg2OTY4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0l942SpYhRLmXseFHJHIC6y0cYw81F_7xvNgam2aJIo&response-content-disposition=attachment%3B%20filename%3Dgpt4all-installer-macos-v3.10.0.dmg&response-content-type=application%2Foctet-stream",
+        "url": "https://github.com/nomic-ai/gpt4all/releases/download/v3.10.0/gpt4all-installer-macos-v3.10.0.dmg"
+      }
+    },
+    {
+      "id": "grammarly-desktop",
+      "arm": {
+        "status": 200,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "",
+        "final_url": "https://download-mac.grammarly.com/versions/1.219.1.1/Grammarly.dmg",
+        "url": "https://download-mac.grammarly.com/versions/1.219.1.1/Grammarly.dmg"
+      }
+    },
+    {
+      "id": "grok-build-app",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/zip",
+        "content_range": "bytes 0-0/253656060",
+        "final_url": "https://downloads.cursor.com/production/5bc9968f8fd296fb222e9752a5194c9ae05aa76c/darwin/arm64/Cursor-darwin-arm64.zip",
+        "url": "https://downloads.cursor.com/production/5bc9968f8fd296fb222e9752a5194c9ae05aa76c/darwin/arm64/Cursor-darwin-arm64.zip"
+      },
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/zip",
+        "content_range": "bytes 0-0/271873283",
+        "final_url": "https://downloads.cursor.com/production/5bc9968f8fd296fb222e9752a5194c9ae05aa76c/darwin/x64/Cursor-darwin-x64.zip",
+        "url": "https://downloads.cursor.com/production/5bc9968f8fd296fb222e9752a5194c9ae05aa76c/darwin/x64/Cursor-darwin-x64.zip"
+      }
+    },
+    {
+      "id": "jan",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/115640203",
+        "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/679506386/a97f9d41-8b3f-424c-9b0c-e4e6be733baf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-26T12%3A58%3A36Z&rscd=attachment%3B+filename%3Djan-mac-universal-0.8.8.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-26T11%3A57%3A53Z&ske=2026-12-26T12%3A58%3A36Z&sks=b&skv=2018-11-09&sig=vdrTj4TQjuLWXZU7DGrDhcWsmaKtTRLa84PrJEpa8TE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODI5MDU2OCwibmJmIjoxNzk4Mjg2OTY4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0l942SpYhRLmXseFHJHIC6y0cYw81F_7xvNgam2aJIo&response-content-disposition=attachment%3B%20filename%3Djan-mac-universal-0.8.8.zip&response-content-type=application%2Foctet-stream",
+        "url": "https://github.com/janhq/jan/releases/download/v0.8.8/jan-mac-universal-0.8.8.zip"
+      }
+    },
+    {
+      "id": "kimi",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "bytes 0-0/398827910",
+        "final_url": "https://kimi-img.moonshot.cn/app/download/mac/kimi_3.2.35.dmg",
+        "url": "https://kimi-img.moonshot.cn/app/download/mac/kimi_3.2.35.dmg"
+      }
+    },
+    {
+      "id": "langflow",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/96474894",
+        "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/599320067/fea80ef0-9e47-4396-a205-c492884576ba?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-26T13%3A07%3A48Z&rscd=attachment%3B+filename%3DLangflow_1.14.0_aarch64.dmg&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-26T12%3A07%3A16Z&ske=2026-12-26T13%3A07%3A48Z&sks=b&skv=2018-11-09&sig=HdO0sWMJOUfJFoEmVvIjdMm%2Fzkq5BTlgtIqlyy0RyJI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODI4ODc2OSwibmJmIjoxNzk4Mjg2OTY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.B4-7b66Swgdfe8jvzTTPIN4ij9xBpFqYnf1D5UKFR8A&response-content-disposition=attachment%3B%20filename%3DLangflow_1.14.0_aarch64.dmg&response-content-type=application%2Foctet-stream",
+        "url": "https://github.com/langflow-ai/langflow/releases/download/v1.14.0/Langflow_1.14.0_aarch64.dmg"
+      },
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/118586035",
+        "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/599320067/63d9058e-e0f2-4903-a9ec-b514985665ec?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-26T12%3A50%3A15Z&rscd=attachment%3B+filename%3DLangflow_1.14.0_universal.dmg&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-26T11%3A49%3A55Z&ske=2026-12-26T12%3A50%3A15Z&sks=b&skv=2018-11-09&sig=gj%2BbRrMZBiUXXyBNp0sbL8E5xOQ%2F7zHDGT8hoko%2BWZQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODI5MDU2OSwibmJmIjoxNzk4Mjg2OTY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kbNFFH4R1zoyv7ypXkfniG43Vw0ICTPZ6Q8b1P5LnOM&response-content-disposition=attachment%3B%20filename%3DLangflow_1.14.0_universal.dmg&response-content-type=application%2Foctet-stream",
+        "url": "https://github.com/langflow-ai/langflow/releases/download/v1.14.0/Langflow_1.14.0_universal.dmg"
+      }
+    },
+    {
+      "id": "lm-studio",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/702233197",
+        "final_url": "https://installers.lmstudio.ai/darwin/arm64/0.4.32-3/LM-Studio-0.4.32-3-arm64.dmg",
+        "url": "https://installers.lmstudio.ai/darwin/arm64/0.4.32-3/LM-Studio-0.4.32-3-arm64.dmg"
+      }
+    },
+    {
+      "id": "microsoft-copilot",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/1161466313",
+        "final_url": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/d8854026-873c-47bf-82bd-966a20710c9e/Copilot-159.0.4402.72.pkg",
+        "url": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/d8854026-873c-47bf-82bd-966a20710c9e/Copilot-159.0.4402.72.pkg"
+      }
+    },
+    {
+      "id": "mistral-vibe-app",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "bytes 0-0/344307480",
+        "final_url": "https://storage.googleapis.com/mistralai-ci-desktop-app/vibe-1.14.0.dmg",
+        "url": "https://storage.googleapis.com/mistralai-ci-desktop-app/vibe-1.14.0.dmg"
+      }
+    },
+    {
+      "id": "msty",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "bytes 0-0/411948875",
+        "final_url": "https://assets.msty.app/prod/latest/mac/Msty_arm64.dmg",
+        "url": "https://assets.msty.app/prod/latest/mac/Msty_arm64.dmg"
+      },
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "bytes 0-0/415495924",
+        "final_url": "https://assets.msty.app/prod/latest/mac/Msty_x64.dmg",
+        "url": "https://assets.msty.app/prod/latest/mac/Msty_x64.dmg"
+      }
+    },
+    {
+      "id": "ollama-app",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/242325423",
+        "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/658928958/4cb0612e-244b-419a-ad48-c6be522062ea?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-26T12%3A52%3A54Z&rscd=attachment%3B+filename%3DOllama-darwin.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-26T11%3A52%3A42Z&ske=2026-12-26T12%3A52%3A54Z&sks=b&skv=2018-11-09&sig=XzEBn4MUEvArrHzJfAsINfoaqkJuo2hPFVkIMAGYwG4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODI5MDQ0NCwibmJmIjoxNzk4Mjg2ODQ0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.v-ywwJQXVKmCYxR-YADErk4cI9fCHCShr3GoDdJVL0I&response-content-disposition=attachment%3B%20filename%3DOllama-darwin.zip&response-content-type=application%2Foctet-stream",
+        "url": "https://github.com/ollama/ollama/releases/download/v0.40.26/Ollama-darwin.zip"
+      }
+    },
+    {
+      "id": "openclaw",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/414039858",
+        "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1103012935/ff589bc8-6d68-4e76-ba52-11eaf4c1f6de?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-26T12%3A45%3A35Z&rscd=attachment%3B+filename%3DOpenClaw-2026.12.20.dmg&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-26T11%3A44%3A39Z&ske=2026-12-26T12%3A45%3A35Z&sks=b&skv=2018-11-09&sig=BTEMN7Q4OlAxpcvtQpBW6PipxUixOOcICcTeqmHUO%2Fw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODI5MDU2NywibmJmIjoxNzk4Mjg2OTY3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gM7W9-uA9ki_KlNiz5L4gZstt_RDLJDSEDt7wC9SttM&response-content-disposition=attachment%3B%20filename%3DOpenClaw-2026.12.20.dmg&response-content-type=application%2Foctet-stream",
+        "url": "https://github.com/openclaw/openclaw/releases/download/v2026.12.20/OpenClaw-2026.12.20.dmg"
+      }
+    },
+    {
+      "id": "opencode-desktop",
+      "arm": {
+        "status": 200,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "",
+        "final_url": "https://opencode.ai/files/bin/2.6.7/opencode-desktop-mac-arm64.dmg",
+        "url": "https://opencode.ai/files/bin/2.6.7/opencode-desktop-mac-arm64.dmg"
+      },
+      "intel": {
+        "status": 200,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "",
+        "final_url": "https://opencode.ai/files/bin/2.6.7/opencode-desktop-mac-x64.dmg",
+        "url": "https://opencode.ai/files/bin/2.6.7/opencode-desktop-mac-x64.dmg"
+      }
+    },
+    {
+      "id": "perplexity",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/468177009",
+        "final_url": "https://macos-download.perplexity.ai/Perplexity.dmg",
+        "url": "https://macos-download.perplexity.ai/Perplexity.dmg"
+      }
+    },
+    {
+      "id": "qoder",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/zip",
+        "content_range": "bytes 0-0/375731373",
+        "final_url": "https://download.qoder.com/qoder-app/releases/0.6.12/Qoder-mac-arm64.zip",
+        "url": "https://download.qoder.com/qoder-app/releases/0.6.12/Qoder-mac-arm64.zip"
+      },
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/zip",
+        "content_range": "bytes 0-0/388436567",
+        "final_url": "https://download.qoder.com/qoder-app/releases/0.6.12/Qoder-mac-x64.zip",
+        "url": "https://download.qoder.com/qoder-app/releases/0.6.12/Qoder-mac-x64.zip"
+      }
+    },
+    {
+      "id": "qoder-cn",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/zip",
+        "content_range": "bytes 0-0/376185380",
+        "final_url": "https://static.qoder.com.cn/qoder-app/releases/0.6.12/Qoder-CN-mac-arm64.zip",
+        "url": "https://static.qoder.com.cn/qoder-app/releases/0.6.12/Qoder-CN-mac-arm64.zip"
+      },
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/zip",
+        "content_range": "bytes 0-0/388889203",
+        "final_url": "https://static.qoder.com.cn/qoder-app/releases/0.6.12/Qoder-CN-mac-x64.zip",
+        "url": "https://static.qoder.com.cn/qoder-app/releases/0.6.12/Qoder-CN-mac-x64.zip"
+      }
+    },
+    {
+      "id": "raycast",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/170316155",
+        "final_url": "https://x-r2.raycast-releases.com/Raycast_2.18.1.0_cb8091f1e1_arm64.dmg",
+        "url": "https://x.raycast-releases.com/download?platform=macos&architecture=arm64&version=2.18.1.0"
+      }
+    },
+    {
+      "id": "raycast-agents",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/129316523",
+        "final_url": "https://agents-r2.raycast-releases.com/RaycastAgents_0.13.0.0_0752c42c32a_arm64.dmg",
+        "url": "https://agents-r2.raycast-releases.com/RaycastAgents_0.13.0.0_0752c42c32a_arm64.dmg"
+      }
+    },
+    {
+      "id": "replit",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/156626945",
+        "final_url": "https://desktop-updates.replit.com/desktop-app/updates/stable/darwin/arm64/artifacts/1.1.39/1798092791008993/Replit-1.1.39-arm64-mac.zip",
+        "url": "https://desktop-updates.replit.com/desktop-app/updates/stable/darwin/arm64/artifacts/1.1.39/1798092791008993/Replit-1.1.39-arm64-mac.zip"
+      }
+    },
+    {
+      "id": "runway",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "bytes 0-0/126052014",
+        "final_url": "https://runway-releases.s3.amazonaws.com/Runway-0.19.2.dmg",
+        "url": "https://runway-releases.s3.amazonaws.com/Runway-0.19.2.dmg"
+      }
+    },
+    {
+      "id": "trae",
+      "arm": {
+        "status": 200,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "",
+        "final_url": "https://lf-cdn.trae.ai/obj/trae-ai-us/pkg/app/releases/stable/2.3.119966/darwin/TRAE-darwin-arm64.dmg",
+        "url": "https://lf-cdn.trae.ai/obj/trae-ai-us/pkg/app/releases/stable/2.3.119966/darwin/TRAE-darwin-arm64.dmg"
+      },
+      "intel": {
+        "status": 200,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "",
+        "final_url": "https://lf-cdn.trae.ai/obj/trae-ai-us/pkg/app/releases/stable/2.3.119966/darwin/TRAE-darwin-x64.dmg",
+        "url": "https://lf-cdn.trae.ai/obj/trae-ai-us/pkg/app/releases/stable/2.3.119966/darwin/TRAE-darwin-x64.dmg"
+      }
+    },
+    {
+      "id": "trae-cn",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "bytes 0-0/420945815",
+        "final_url": "https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.124243/darwin/TRAE_CN-darwin-arm64.dmg",
+        "url": "https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.124243/darwin/TRAE_CN-darwin-arm64.dmg"
+      },
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "bytes 0-0/458485740",
+        "final_url": "https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.124243/darwin/TRAE_CN-darwin-x64.dmg",
+        "url": "https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.124243/darwin/TRAE_CN-darwin-x64.dmg"
+      }
+    },
+    {
+      "id": "warp",
+      "arm": {
+        "status": 200,
+        "ok": true,
+        "method": "HEAD",
+        "type": "text/html; charset=utf-8",
+        "content_range": "",
+        "final_url": "https://app.warp.dev/download/brew?version=v0.2026.12.16.08.18.stable_00&package=dmg",
+        "url": "https://app.warp.dev/download/brew?version=v0.2026.12.16.08.18.stable_00&package=dmg"
+      }
+    },
+    {
+      "id": "warp-agent-cli",
+      "arm": {
+        "status": 200,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/gzip",
+        "content_range": "",
+        "final_url": "https://releases.warp.dev/stable/v0.2026.12.16.08.18.stable_00/tui/macos/aarch64/warp-tui-stable-macos-aarch64.tar.gz",
+        "url": "https://releases.warp.dev/stable/v0.2026.12.16.08.18.stable_00/tui/macos/aarch64/warp-tui-stable-macos-aarch64.tar.gz"
+      },
+      "intel": {
+        "status": 200,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/gzip",
+        "content_range": "",
+        "final_url": "https://releases.warp.dev/stable/v0.2026.12.16.08.18.stable_00/tui/macos/x86_64/warp-tui-stable-macos-x86_64.tar.gz",
+        "url": "https://releases.warp.dev/stable/v0.2026.12.16.08.18.stable_00/tui/macos/x86_64/warp-tui-stable-macos-x86_64.tar.gz"
+      }
+    },
+    {
+      "id": "workbuddy-ai",
+      "intel": {
+        "status": 200,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "",
+        "final_url": "https://codebuddy-1328495429.cos.accelerate.myqcloud.com/workbuddy/saas/darwin-x64/WorkBuddy-darwin-x64-5.13.4.47406245-82cc282b.dmg",
+        "url": "https://codebuddy-1328495429.cos.accelerate.myqcloud.com/workbuddy/saas/darwin-x64/WorkBuddy-darwin-x64-5.13.4.47406245-82cc282b.dmg"
+      },
+      "arm": {
+        "status": 200,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "",
+        "final_url": "https://codebuddy-1328495429.cos.accelerate.myqcloud.com/workbuddy/saas/darwin-arm64/WorkBuddy-darwin-arm64-5.13.4.47406245-82cc282b.dmg",
+        "url": "https://codebuddy-1328495429.cos.accelerate.myqcloud.com/workbuddy/saas/darwin-arm64/WorkBuddy-darwin-arm64-5.13.4.47406245-82cc282b.dmg"
+      }
+    },
+    {
+      "id": "workbuddy-cn",
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "bytes 0-0/409103535",
+        "final_url": "https://download.codebuddy.cn/workbuddy/saas/darwin-x64/WorkBuddy-darwin-x64-5.13.2.46730741-396a5079.dmg",
+        "url": "https://download.codebuddy.cn/workbuddy/saas/darwin-x64/WorkBuddy-darwin-x64-5.13.2.46730741-396a5079.dmg"
+      },
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "bytes 0-0/384647568",
+        "final_url": "https://download.codebuddy.cn/workbuddy/saas/darwin-arm64/WorkBuddy-darwin-arm64-5.13.2.46730741-396a5079.dmg",
+        "url": "https://download.codebuddy.cn/workbuddy/saas/darwin-arm64/WorkBuddy-darwin-arm64-5.13.2.46730741-396a5079.dmg"
+      }
+    },
+    {
+      "id": "yuanbao",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/x-apple-diskimage",
+        "content_range": "bytes 0-0/115264283",
+        "final_url": "https://cdn-hybrid-prod.hunyuan.tencent.com/Desktop/official/ba264ab6cc72d261ad397b2b6aa47267/yuanbao_2.98.0.607_universal.dmg",
+        "url": "https://cdn-hybrid-prod.hunyuan.tencent.com/Desktop/official/ba264ab6cc72d261ad397b2b6aa47267/yuanbao_2.98.0.607_universal.dmg"
+      }
+    },
+    {
+      "id": "zed",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/96082832",
+        "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/340547520/fc2fb0e5-17db-4f33-b0a4-014060c6745d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-26T12%3A53%3A30Z&rscd=attachment%3B+filename%3DZed-aarch64.dmg&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-26T11%3A52%3A35Z&ske=2026-12-26T12%3A53%3A30Z&sks=b&skv=2018-11-09&sig=Y9HTbQYlHtUKkvGoZQyof6ukrBhNmayxRgDXpbxKR20%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODI4ODc2NSwibmJmIjoxNzk4Mjg2OTY1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.H8Od4XUkoZtzUMs5bD5KbwBZFyjHF2TakONcbqJU-Vc&response-content-disposition=attachment%3B%20filename%3DZed-aarch64.dmg&response-content-type=application%2Foctet-stream",
+        "url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-aarch64.dmg"
+      },
+      "intel": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/octet-stream",
+        "content_range": "bytes 0-0/105911144",
+        "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/340547520/845af790-2dc3-4a3e-bfef-52fc029aa1fd?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-26T13%3A08%3A02Z&rscd=attachment%3B+filename%3DZed-x86_64.dmg&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-26T12%3A07%3A35Z&ske=2026-12-26T13%3A08%3A02Z&sks=b&skv=2018-11-09&sig=JwgrjfXka1l8bvWH%2Bi0KcSAuM9td2v%2B%2FeJal4zDYr60%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODI5MDU2NSwibmJmIjoxNzk4Mjg2OTY1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fbD1ewYZc3mynyAejG6SDGaxz5XJGj6XK10TCANVIFk&response-content-disposition=attachment%3B%20filename%3DZed-x86_64.dmg&response-content-type=application%2Foctet-stream",
+        "url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-x86_64.dmg"
+      }
+    },
+    {
+      "id": "zed-delta",
+      "arm": {
+        "status": 206,
+        "ok": true,
+        "method": "HEAD",
+        "type": "application/zip",
+        "content_range": "bytes 0-0/102562013",
+        "final_url": "https://releases.delta.dev/releases/stable/0.33.0/macos/aarch64/Delta.app.zip",
+        "url": "https://releases.delta.dev/releases/stable/0.33.0/macos/aarch64/Delta.app.zip"
+      }
+    }
+  ]
+}
