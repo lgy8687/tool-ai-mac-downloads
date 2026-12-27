@@ -894,5 +894,35 @@
     "homepage": "https://www.grammarly.com/desktop",
     "initialArmOk": true,
     "initialIntelOk": null
+  },
+  {
+    "id": "mira",
+    "name": "Mira",
+    "desc": "AI 智能体工作台，支持运行 Claude Code、Codex 等工具，管理本机或协作会话。",
+    "category": "agent",
+    "origin": "global",
+    "note": "Mac 需 macOS 13 及以上；可使用自己的账号或平台额度",
+    "homepage": "https://mira.pro/",
+    "version": "0.0.935",
+    "url": "https://mira.pro/d/mac",
+    "urlIntel": "https://mira.pro/d/mac-x64",
+    "initialArmOk": true,
+    "initialIntelOk": true,
+    "primaryLabel": "Apple 芯片版 ↓"
+  },
+  {
+    "id": "orca",
+    "name": "Orca",
+    "desc": "开源 AI 编程工作台，支持并行运行 Codex、Claude Code 等智能体并查看代码改动。",
+    "category": "ide",
+    "origin": "global",
+    "note": "支持多智能体并行，下载入口指向官方最新稳定版",
+    "homepage": "https://orca.dev/",
+    "version": "1.4.324",
+    "url": "https://github.com/stablyai/orca/releases/latest/download/orca-macos-arm64.dmg",
+    "urlIntel": "https://github.com/stablyai/orca/releases/latest/download/orca-macos-x64.dmg",
+    "initialArmOk": true,
+    "initialIntelOk": true,
+    "primaryLabel": "Apple 芯片版 ↓"
   }
 ]
