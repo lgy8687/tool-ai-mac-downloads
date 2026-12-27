@@ -1,12 +1,10 @@
 name: Update ARC leaderboard
 on:
-  schedule:
-    - cron: '23 */6 * * *'
   workflow_dispatch:
 permissions:
   contents: write
 concurrency:
-  group: update-arc
+  group: leaderboard-update
   cancel-in-progress: false
 jobs:
   update:

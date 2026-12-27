@@ -1,12 +1,10 @@
 name: Update OpenRouter leaderboard
 on:
-  schedule:
-    - cron: '13 */6 * * *'
   workflow_dispatch:
 permissions:
   contents: write
 concurrency:
-  group: update-openrouter
+  group: leaderboard-update
   cancel-in-progress: false
 jobs:
   update:

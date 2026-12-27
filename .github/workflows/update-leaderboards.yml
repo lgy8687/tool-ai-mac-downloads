@@ -1,0 +1,47 @@
+name: Daily leaderboard update
+on:
+  schedule:
+    - cron: '15 2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: leaderboard-update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install beautifulsoup4
+      - name: Update Artificial Analysis
+        id: aa
+        continue-on-error: true
+        env:
+          ARTIFICIAL_ANALYSIS_API_KEY: ${{ secrets.ARTIFICIAL_ANALYSIS_API_KEY }}
+        run: python update_aa.py
+      - name: Update ARC Prize
+        id: arc
+        continue-on-error: true
+        run: python update_arc.py
+      - name: Update OpenRouter
+        id: openrouter
+        continue-on-error: true
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python update_openrouter.py
+      - name: Save successful snapshots
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add aa-leaderboard.json arc-leaderboard.json openrouter-leaderboard.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update daily leaderboard snapshots'
+            git push
+          fi
+      - name: Report failed sources
+        if: steps.aa.outcome == 'failure' || steps.arc.outcome == 'failure' || steps.openrouter.outcome == 'failure'
+        run: exit 1

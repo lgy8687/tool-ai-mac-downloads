@@ -1,12 +1,10 @@
 name: Update Artificial Analysis leaderboard
 on:
-  schedule:
-    - cron: '41 */6 * * *'
   workflow_dispatch:
 permissions:
   contents: write
 concurrency:
-  group: update-aa
+  group: leaderboard-update
   cancel-in-progress: false
 jobs:
   update:
